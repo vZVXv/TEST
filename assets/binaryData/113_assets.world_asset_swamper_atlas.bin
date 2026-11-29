@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TextureAtlas imagePath='swamper.png'>
+<SubTexture name='walk_1' x='0' y='0' width='32' height='32'/>
+<SubTexture name='walk_2' x='32' y='0' width='32' height='32'/>
+<SubTexture name='walk_3' x='64' y='0' width='32' height='32'/>
+<SubTexture name='walk_4' x='32' y='0' width='32' height='32'/>
+
+<SubTexture name='head_default' x='96' y='0' width='32' height='32'/>
+<SubTexture name='hand' x='96' y='32' width='32' height='32'/>
+
+<SubTexture name='water_1' x='0' y='32' width='32' height='32'/>
+<SubTexture name='water_2' x='32' y='32' width='32' height='32'/>
+<SubTexture name='water_3' x='64' y='32' width='32' height='32'/>
+</TextureAtlas>
